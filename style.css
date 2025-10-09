@@ -1,3 +1,44 @@
-#welcome{
+/*body {
+   background-image:  url("iamges/birthday cake.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: 'Poppins', sans-serif;
+    margin: 0px;
+}
+.gradient {
+    background:  linear-gradient(rgba(255, 192, 203, 0.6), rgba(255, 255, 255, 0.9))
+    
+}*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+/* Gradient header Section */
+#welcome {
+    font-size: 40px;
+    color: #222;
+    margin-bottom: 15px;
+}
+nav a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    margin: 0 15px;
+}
+nav a:hover {
+    color: #d63384;
+}
+.cake-section {
+    background: url("iamges/birthday cake.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(3px) brightness(0.95); /* adds blur and soft brightness */
+    height: 70vh;
+    margin-top: 40px;
+    border-radius: 15px;
     
 }
+    
