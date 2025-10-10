@@ -1,0 +1,56 @@
+#submit{
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+}
+submit:hover{
+  background-color: #5c595a;
+    transition: all 0.2s ease;
+}
+.birthday-message {
+  text-align: center; /* center the text */
+  
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 80px rgba(0,0,0,0.1);
+  max-width: 900px;
+  height: 300px;
+  margin: 20px auto; /* center the container */
+  font-family: 'Poppins', sans-serif;
+}
+
+.birthday-message h2 {
+  font-size: 20px;
+  color: #ff69b4; /* bright pink */
+  margin-bottom: 10px;
+}
+
+.birthday-message p {
+  font-size: 1.2em;
+  color: #333;
+}
+.contact-container {
+    text-align: center; /* center the text */
+    background: linear-gradient(135deg, #ffb6c1, #ffe4e1); /* soft pink gradient */
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 80px rgba(0,0,0,0.1);
+  max-width: 500px;
+  margin: 20px auto; /* center the container */
+  font-family: 'Poppins', sans-serif;
+}
+#message{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  height: 200px;
+  width: 300px;
+  padding-left: 40px;
+}
